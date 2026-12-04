@@ -11,7 +11,7 @@ Tower Climb, Godot 4 ile yapılmış 2D, sonsuz bir kule tırmanma oyunu. Kartal
 | | |
 |---|---|
 | ![Roketle uçuş](docs/screenshots/rocket.png) | ![Elmas mağazası](docs/screenshots/shop.png) |
-| ![Ana menü](docs/screenshots/menu.png) | **[⬇ Windows / Linux için indir](https://github.com/tahapek5454/Tower-Climb/releases/latest)** |
+| ![Ana menü](docs/screenshots/menu.png) | **[⬇ Linux için indir](https://github.com/AIVoidLabs/Tower-Climb/releases/latest)** |
 
 ![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.0.0-2ec4b6)
 ![Godot](https://img.shields.io/badge/Godot-4.7-478cbf?logo=godotengine&logoColor=white)
@@ -54,13 +54,11 @@ Tower Climb, Godot 4 ile yapılmış 2D, sonsuz bir kule tırmanma oyunu. Kartal
 
 ### Windows
 
-1. [Son sürümün sayfasından](https://github.com/tahapek5454/Tower-Climb/releases/latest) `TowerClimb-v1.0.0-windows.zip` dosyasını indir.
-2. Zip'i bir klasöre çıkar ve `TowerClimb.exe`'yi çalıştır. Kurulum gerekmez (Windows 10/11, 64 bit).
-3. Windows "Bilgisayarınız korundu" uyarısı gösterirse **Ek bilgi → Yine de çalıştır**'a tıkla. Exe imzasız olduğu için bu uyarı çıkıyor.
+Hazır Windows paketi henüz yayınlanmadı. Şimdilik [kaynaktan çalıştırabilirsin](#kaynaktan-çalıştır).
 
 ### Linux
 
-1. [Son sürümün sayfasından](https://github.com/tahapek5454/Tower-Climb/releases/latest) `TowerClimb-v1.0.0-linux.tar.gz` dosyasını indir.
+1. [Son sürümün sayfasından](https://github.com/AIVoidLabs/Tower-Climb/releases/latest) `TowerClimb-v1.0.0-linux.tar.gz` dosyasını indir.
 2. Arşivi çıkar:
    ```bash
    tar -xzf TowerClimb-v1.0.0-linux.tar.gz
@@ -76,7 +74,7 @@ Tower Climb, Godot 4 ile yapılmış 2D, sonsuz bir kule tırmanma oyunu. Kartal
 1. [Godot 4.7](https://godotengine.org/download)'yi indir. **Standard** sürüm yeterli, .NET sürümü gerekmez.
 2. Depoyu klonla:
    ```bash
-   git clone https://github.com/tahapek5454/Tower-Climb.git
+   git clone https://github.com/AIVoidLabs/Tower-Climb.git
    ```
 3. Godot'da **Import** ile `project.godot` dosyasını aç, sonra `F5` ile çalıştır.
 

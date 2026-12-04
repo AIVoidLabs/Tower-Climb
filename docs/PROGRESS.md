@@ -1,5 +1,7 @@
 # İlerleme
 
+**Release (2026-12-04):** `v1.0.0` GitHub Release'i `AIVoidLabs/Tower-Climb` deposunda, şimdilik yalnız Linux paketiyle (bu makinede `gh` var, kullanıcı onayıyla kullanıldı). README bağlantıları bu depoyu gösteriyor. Windows paketi henüz yok (Windows şablonları kurulu değil).
+
 **Linux dışa aktarım (2026-12-04):** `export_presets.cfg` "Linux" preset'i (release, x86_64, pck gömülü, tests/addons/gut/tools hariç) → `build/linux/TowerClimb.x86_64` (74 MB), paket `build/TowerClimb-v1.0.0-linux.tar.gz`. Ubuntu 26.04 makinede çalıştırıldı (geçici XDG_DATA_HOME, `--write-movie`): hatasız, ana menü ve v1.0.0 görünüyor; elle oynanış testi kullanıcıda. Godot Flatpak (`flatpak run org.godotengine.Godot`); şablonlar `~/.var/app/org.godotengine.Godot/data/godot/export_templates/4.7.2.stable/`. Aşağıdaki "Linux ertelendi" notu artık geçersiz (macOS hâlâ ertelenmiş).
 
 **Aktif aşama:** **Aşama 7 — Paylaşım: TAMAMLANDI (2026-11-14), kullanıcı onayı bekleniyor.** GitHub'da `v1.0.0` etiketi ve Release (kullanıcı açtı, Windows zip). README'de 4 ekran görüntüsü (`docs/screenshots/`: combo, rocket, shop, menu; gerçek oyundan, geçici `override.cfg` ile ayrı user:// klasöründe — kullanıcı kaydı okunmadı/yazılmadı; F6 ışınlanması kombo sayıldığı için kullanılmadı, doğal oynanış). Ertelenen (kullanıcı kararı): Linux/macOS dışa aktarım (test edilemiyor), itch.io + web sürümü (web şablonları eksik). Not: F6 ile bölüm atlamak 100+ katlık kombo/puan sayıyor (yalnız debug; dokunulmadı). Aşağısı aşamanın ayrıntısı:
